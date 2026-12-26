@@ -1,0 +1,51 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea/
+
+# Python
+.venv-build/
+scripts/__pycache__/
+backend/__pycache__/
+backend/venv/
+backend/.venv/
+backend/*.pyc
+backend/.pytest_cache/
+backend/.env
+
+# Database
+backend/*.db
+backend/*.db-journal
+
+# Internal / private (tracked in separate private repo, never published here)
+/notes/
+/mr-links-static-handoff.md
+/AGENTS.md
+/CLAUDE.md
+
+# Design exploration mockups — local scratch, never shipped or published
+/explorations/
+
+# Vendored theme repos kept locally as design reference, not published
+/Theme references/
